@@ -1,0 +1,101 @@
+{
+ "_note": "Lesson + worksheet + quiz generation matrix (master prompt section 10). Fractions at Class 3 and Class 8 lets a reviewer compare level adaptation.",
+ "cases": [
+  {
+   "subject": "Mathematics",
+   "topic": "Fractions",
+   "grade": 3,
+   "language": "en"
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Fractions",
+   "grade": 8,
+   "language": "en"
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Algebra",
+   "grade": 8,
+   "language": "hi"
+  },
+  {
+   "subject": "Mathematics",
+   "topic": "Geometry",
+   "grade": 6,
+   "language": "kn"
+  },
+  {
+   "subject": "Physics",
+   "topic": "Motion",
+   "grade": 9,
+   "language": "en"
+  },
+  {
+   "subject": "Chemistry",
+   "topic": "Acids and Bases",
+   "grade": 10,
+   "language": "te"
+  },
+  {
+   "subject": "Biology",
+   "topic": "Genetics",
+   "grade": 12,
+   "language": "en"
+  },
+  {
+   "subject": "English",
+   "topic": "Grammar: tenses",
+   "grade": 6,
+   "language": "en"
+  },
+  {
+   "subject": "Environmental Studies",
+   "topic": "Plants",
+   "grade": 3,
+   "language": "hi"
+  },
+  {
+   "subject": "History",
+   "topic": "The Mughal Empire",
+   "grade": 8,
+   "language": "en"
+  },
+  {
+   "subject": "Geography",
+   "topic": "Rivers of India",
+   "grade": 6,
+   "language": "kn"
+  },
+  {
+   "subject": "Economics",
+   "topic": "Demand and supply",
+   "grade": 12,
+   "language": "en"
+  },
+  {
+   "subject": "Computer Science",
+   "topic": "What is an algorithm",
+   "grade": 10,
+   "language": "te"
+  },
+  {
+   "subject": "Programming",
+   "topic": "Loops in Python",
+   "grade": 11,
+   "language": "en"
+  },
+  {
+   "subject": "Artificial Intelligence",
+   "topic": "What is machine learning",
+   "grade": 12,
+   "language": "en"
+  },
+  {
+   "subject": "Indian Classical Music",
+   "topic": "Introduction to ragas",
+   "grade": 8,
+   "language": "en"
+  }
+ ]
+}
