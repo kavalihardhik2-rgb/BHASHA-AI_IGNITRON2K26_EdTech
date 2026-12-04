@@ -1,0 +1,19 @@
+# secrets: never commit real keys
+.env
+**/.env
+!**/.env.example
+# runtime data (accounts database, translation feedback)
+backend/phase2_education/data/
+backend/phase1_translation/data/feedback.jsonl
+backend/phase1_translation/data/glossary_overrides.json
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# node
+frontend/node_modules/
+frontend/dist/
+# OS / editors
+.DS_Store
+.vscode/
