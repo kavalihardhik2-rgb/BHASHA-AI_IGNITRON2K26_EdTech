@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Kannada", "Noto Sans Telugu", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+
+  --color-ink-950: #12112e;
+  --color-ink-900: #1f1d4d;
+  --color-ink-800: #2d2a6b;
+  --color-ink-700: #3e3a8a;
+  --color-ink-600: #5450a8;
+  --color-ink-100: #e8e7f6;
+  --color-ink-50: #f3f2fb;
+
+  --color-marigold-600: #965500; /* darkened from #c77700 for 4.5:1 text contrast */
+  --color-marigold-500: #e58e00;
+  --color-marigold-400: #f5a524;
+  --color-marigold-100: #fdecc8;
+  --color-marigold-50: #fff7e6;
+
+  --color-leaf-700: #1d6b42;
+  --color-leaf-600: #23824f;
+  --color-leaf-100: #d7f0e1;
+
+  --color-brick-700: #a33124;
+  --color-brick-100: #fbe1dc;
+
+  --color-paper: #fbf8f3;
+  --color-line: #e6e1d6;
+}
+
+html { background: var(--color-paper); }
+body { @apply font-sans text-ink-950 antialiased; font-size: 16px; line-height: 1.6; }
+h1, h2, h3 { @apply font-display; line-height: 1.2; }
+
+/* Visible keyboard focus everywhere */
+:focus-visible { outline: 3px solid var(--color-marigold-400); outline-offset: 2px; border-radius: 6px; }
+/* The main region receives focus programmatically on navigation; it should not show a ring. */
+#main:focus, #main:focus-visible { outline: none; }
+
+/* 3D Explore: hotspots on the far side of a model are dimmed */
+model-viewer .hotspot:not([data-visible]) { opacity: 0.35; }
+
+/* Markdown output */
+.prose-bhasha h1 { @apply text-2xl font-bold mt-4 mb-2 text-ink-900; }
+.prose-bhasha h2 { @apply text-xl font-bold mt-5 mb-2 text-ink-900; }
+.prose-bhasha h3 { @apply text-lg font-semibold mt-4 mb-1 text-ink-900; }
+.prose-bhasha p { @apply my-2; }
+.prose-bhasha ul { @apply list-disc pl-6 my-2 space-y-1; }
+.prose-bhasha ol { @apply list-decimal pl-6 my-2 space-y-1; }
+.prose-bhasha strong { @apply font-semibold text-ink-900; }
+.prose-bhasha code { @apply bg-ink-50 px-1 rounded text-[0.95em]; }
+.prose-bhasha pre { @apply bg-ink-50 p-3 rounded-lg overflow-x-auto my-3; }
+.prose-bhasha table { @apply border-collapse my-3; }
+.prose-bhasha td, .prose-bhasha th { @apply border border-line px-2 py-1; }
+
+/* Flashcard flip */
+.flip-card { perspective: 1200px; }
+.flip-inner { transition: transform 0.45s ease; transform-style: preserve-3d; }
+.flip-card.flipped .flip-inner { transform: rotateY(180deg); }
+.flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); }
+@media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+  .print-break { break-before: page; }
+}
