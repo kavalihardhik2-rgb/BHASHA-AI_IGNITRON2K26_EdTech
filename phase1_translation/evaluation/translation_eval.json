@@ -1,0 +1,524 @@
+{
+ "_note": "Translation evaluation set. English sentences written for this project. The Hindi, Kannada and Telugu source sentences were written by the developer and should be checked by a fluent speaker before scores are relied on. 'keep' lists tokens that must appear unchanged in the output. 'meaning' is an English gloss for the reviewer. 'terms' (BHASHA AI 3.0) lists science terms whose glossary equivalent is checked; only terms a teacher marked reviewed should be expected, the rest are reported for a person to judge.",
+ "items": [
+  {
+   "id": "en-num-unit",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Water boils at 100 °C at sea level.",
+   "keep": [
+    "100",
+    "°C"
+   ]
+  },
+  {
+   "id": "en-formula-area",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "The area of a circle is πr², where r is the radius.",
+   "keep": [
+    "πr²"
+   ]
+  },
+  {
+   "id": "en-speed",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Speed = distance ÷ time. If a bus travels 120 km in 2 hours, its speed is 60 km/h.",
+   "keep": [
+    "120",
+    "60",
+    "km/h"
+   ]
+  },
+  {
+   "id": "en-chem-eq",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "In photosynthesis, 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in the presence of sunlight and chlorophyll.",
+   "keep": [
+    "6CO₂",
+    "6H₂O",
+    "C₆H₁₂O₆",
+    "6O₂"
+   ]
+  },
+  {
+   "id": "en-name-year",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Dr. A. P. J. Abdul Kalam was born in Rameswaram in 1931.",
+   "keep": [
+    "1931"
+   ]
+  },
+  {
+   "id": "en-fractions",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Add 3/4 and 1/8. First make the denominators equal: 3/4 = 6/8, so the answer is 7/8.",
+   "keep": [
+    "3/4",
+    "1/8",
+    "6/8",
+    "7/8"
+   ]
+  },
+  {
+   "id": "en-physics-law",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Newton's second law of motion states that F = ma.",
+   "keep": [
+    "F = ma"
+   ]
+  },
+  {
+   "id": "en-biology-term",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "The human heart has four chambers: two atria and two ventricles.",
+   "keep": []
+  },
+  {
+   "id": "en-instruction",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Open your textbook to page 42 and answer questions 1 to 5.",
+   "keep": [
+    "42"
+   ]
+  },
+  {
+   "id": "en-paragraphs",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Acids turn blue litmus paper red.\n\nBases turn red litmus paper blue.\n\nA solution with pH 7 is neutral.",
+   "keep": [
+    "7"
+   ]
+  },
+  {
+   "id": "en-big-number",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "The Earth's inner core has a radius of about 1,220 km.",
+   "keep": [
+    "km"
+   ]
+  },
+  {
+   "id": "en-algebra",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Use a = b + c. When b = 2 and c = 5, a = 7.",
+   "keep": [
+    "a = b + c",
+    "b = 2",
+    "c = 5",
+    "a = 7"
+   ]
+  },
+  {
+   "id": "en-history",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Mahatma Gandhi led the Dandi March in 1930 to protest against the salt tax.",
+   "keep": [
+    "1930"
+   ]
+  },
+  {
+   "id": "en-decimal",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Convert 2.5 kg into grams: 2.5 × 1000 = 2500 g.",
+   "keep": [
+    "2.5",
+    "1000",
+    "2500"
+   ]
+  },
+  {
+   "id": "en-code",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "In Python, print('Hello') shows Hello on the screen.",
+   "keep": [
+    "print('Hello')"
+   ]
+  },
+  {
+   "id": "hi-boil",
+   "source_language": "hi",
+   "targets": [
+    "en"
+   ],
+   "text": "पानी 100 °C पर उबलता है।",
+   "keep": [
+    "100",
+    "°C"
+   ],
+   "meaning": "Water boils at 100 °C."
+  },
+  {
+   "id": "hi-triangle",
+   "source_language": "hi",
+   "targets": [
+    "en"
+   ],
+   "text": "किसी त्रिभुज के तीनों कोणों का योग 180° होता है।",
+   "keep": [
+    "180°"
+   ],
+   "meaning": "The three angles of a triangle add up to 180°."
+  },
+  {
+   "id": "hi-capital",
+   "source_language": "hi",
+   "targets": [
+    "en"
+   ],
+   "text": "भारत की राजधानी नई दिल्ली है।",
+   "keep": [],
+   "meaning": "The capital of India is New Delhi."
+  },
+  {
+   "id": "hi-photo",
+   "source_language": "hi",
+   "targets": [
+    "en"
+   ],
+   "text": "प्रकाश संश्लेषण में पौधे सूर्य के प्रकाश का उपयोग करके भोजन बनाते हैं।",
+   "keep": [],
+   "meaning": "In photosynthesis, plants make food using sunlight."
+  },
+  {
+   "id": "hi-equation",
+   "source_language": "hi",
+   "targets": [
+    "en"
+   ],
+   "text": "यदि x + 3 = 10 है, तो x = 7 होगा।",
+   "keep": [
+    "x + 3 = 10",
+    "x = 7"
+   ],
+   "meaning": "If x + 3 = 10, then x = 7."
+  },
+  {
+   "id": "kn-boil",
+   "source_language": "kn",
+   "targets": [
+    "en"
+   ],
+   "text": "ನೀರು 100 °C ನಲ್ಲಿ ಕುದಿಯುತ್ತದೆ.",
+   "keep": [
+    "100",
+    "°C"
+   ],
+   "meaning": "Water boils at 100 °C."
+  },
+  {
+   "id": "kn-orbit",
+   "source_language": "kn",
+   "targets": [
+    "en"
+   ],
+   "text": "ಭೂಮಿಯು ಸೂರ್ಯನ ಸುತ್ತ ಸುತ್ತುತ್ತದೆ.",
+   "keep": [],
+   "meaning": "The Earth goes around the Sun."
+  },
+  {
+   "id": "kn-triangle",
+   "source_language": "kn",
+   "targets": [
+    "en"
+   ],
+   "text": "ತ್ರಿಭುಜದ ಮೂರು ಕೋನಗಳ ಮೊತ್ತ 180° ಆಗಿರುತ್ತದೆ.",
+   "keep": [
+    "180°"
+   ],
+   "meaning": "The three angles of a triangle add up to 180°."
+  },
+  {
+   "id": "kn-photo",
+   "source_language": "kn",
+   "targets": [
+    "en"
+   ],
+   "text": "ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ಆಹಾರವನ್ನು ತಯಾರಿಸುತ್ತವೆ.",
+   "keep": [],
+   "meaning": "Plants make food from sunlight."
+  },
+  {
+   "id": "kn-equation",
+   "source_language": "kn",
+   "targets": [
+    "en"
+   ],
+   "text": "x + 3 = 10 ಆದರೆ x = 7.",
+   "keep": [
+    "x + 3 = 10",
+    "x = 7"
+   ],
+   "meaning": "If x + 3 = 10, then x = 7."
+  },
+  {
+   "id": "te-boil",
+   "source_language": "te",
+   "targets": [
+    "en"
+   ],
+   "text": "నీరు 100 °C వద్ద మరుగుతుంది.",
+   "keep": [
+    "100",
+    "°C"
+   ],
+   "meaning": "Water boils at 100 °C."
+  },
+  {
+   "id": "te-orbit",
+   "source_language": "te",
+   "targets": [
+    "en"
+   ],
+   "text": "భూమి సూర్యుని చుట్టూ తిరుగుతుంది.",
+   "keep": [],
+   "meaning": "The Earth goes around the Sun."
+  },
+  {
+   "id": "te-triangle",
+   "source_language": "te",
+   "targets": [
+    "en"
+   ],
+   "text": "త్రిభుజంలోని మూడు కోణాల మొత్తం 180°.",
+   "keep": [
+    "180°"
+   ],
+   "meaning": "The three angles of a triangle add up to 180°."
+  },
+  {
+   "id": "te-photo",
+   "source_language": "te",
+   "targets": [
+    "en"
+   ],
+   "text": "మొక్కలు సూర్యరశ్మిని ఉపయోగించి ఆహారాన్ని తయారు చేస్తాయి.",
+   "keep": [],
+   "meaning": "Plants make food using sunlight."
+  },
+  {
+   "id": "te-equation",
+   "source_language": "te",
+   "targets": [
+    "en"
+   ],
+   "text": "x + 3 = 10 అయితే x = 7.",
+   "keep": [
+    "x + 3 = 10",
+    "x = 7"
+   ],
+   "meaning": "If x + 3 = 10, then x = 7."
+  },
+  {
+   "id": "en-term-friction",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Friction between the brake pads and the wheel slows down a bicycle.",
+   "keep": [],
+   "subject": "physics",
+   "terms": [
+    "friction"
+   ]
+  },
+  {
+   "id": "en-term-force",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "A force can change the speed or the direction of a moving object.",
+   "keep": [],
+   "subject": "physics",
+   "terms": [
+    "force"
+   ]
+  },
+  {
+   "id": "en-term-motion",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "The motion of a bullock cart is slower on a muddy road.",
+   "keep": [],
+   "subject": "physics",
+   "terms": [
+    "motion"
+   ]
+  },
+  {
+   "id": "en-term-gravity",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Gravity pulls a mango from the tree towards the ground.",
+   "keep": [],
+   "subject": "physics",
+   "terms": [
+    "gravity"
+   ]
+  },
+  {
+   "id": "en-term-energy",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "A solar panel changes light energy into electrical energy.",
+   "keep": [],
+   "subject": "physics",
+   "terms": [
+    "energy"
+   ]
+  },
+  {
+   "id": "en-term-pressure",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "The pressure inside a pressure cooker raises the boiling point of water to about 120 °C.",
+   "keep": [
+    "120",
+    "°C"
+   ],
+   "subject": "physics",
+   "terms": [
+    "pressure"
+   ]
+  },
+  {
+   "id": "en-term-acceleration",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "When the cyclist pedals harder, the acceleration of the bicycle increases.",
+   "keep": [],
+   "subject": "physics",
+   "terms": [
+    "acceleration"
+   ]
+  },
+  {
+   "id": "en-term-photosynthesis",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "Photosynthesis lets green leaves make food using sunlight, water and carbon dioxide.",
+   "keep": [],
+   "subject": "biology",
+   "terms": [
+    "photosynthesis"
+   ]
+  },
+  {
+   "id": "en-term-respiration",
+   "source_language": "en",
+   "targets": [
+    "hi",
+    "kn",
+    "te"
+   ],
+   "text": "During respiration, our cells release energy from food.",
+   "keep": [],
+   "subject": "biology",
+   "terms": [
+    "respiration"
+   ]
+  }
+ ]
+}

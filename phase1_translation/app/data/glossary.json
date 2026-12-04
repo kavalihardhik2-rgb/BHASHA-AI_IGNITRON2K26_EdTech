@@ -1,0 +1,308 @@
+{
+ "_comment": "Hindi equivalents follow common NCERT Hindi-medium usage but are UNREVIEWED: a teacher or fluent speaker must check each one and set review_status to 'reviewed' before it is used as a translation hint. Add Kannada, Telugu and other languages under 'targets'.",
+ "entries": [
+  {
+   "term": "photosynthesis",
+   "subject": "biology",
+   "definition": "How green plants make food from carbon dioxide and water using sunlight",
+   "targets": {
+    "hi": "प्रकाश संश्लेषण"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "cell",
+   "subject": "biology",
+   "definition": "The basic unit of life",
+   "targets": {
+    "hi": "कोशिका"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": true
+  },
+  {
+   "term": "cell",
+   "subject": "physics",
+   "definition": "A device that produces electricity from a chemical reaction",
+   "targets": {
+    "hi": "सेल"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": true
+  },
+  {
+   "term": "nucleus",
+   "subject": "biology",
+   "definition": "The part of a cell that holds its genetic material",
+   "targets": {
+    "hi": "केंद्रक"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": true
+  },
+  {
+   "term": "nucleus",
+   "subject": "physics",
+   "definition": "The centre of an atom, made of protons and neutrons",
+   "targets": {
+    "hi": "नाभिक"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": true
+  },
+  {
+   "term": "gravitation",
+   "subject": "physics",
+   "definition": "The force of attraction between any two masses",
+   "targets": {
+    "hi": "गुरुत्वाकर्षण"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "force",
+   "subject": "physics",
+   "definition": "A push or a pull",
+   "targets": {
+    "hi": "बल"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "energy",
+   "subject": "physics",
+   "definition": "The ability to do work",
+   "targets": {
+    "hi": "ऊर्जा"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "velocity",
+   "subject": "physics",
+   "definition": "Speed in a given direction",
+   "targets": {
+    "hi": "वेग"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "acceleration",
+   "subject": "physics",
+   "definition": "The rate of change of velocity",
+   "targets": {
+    "hi": "त्वरण"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "mass",
+   "subject": "physics",
+   "definition": "The amount of matter in an object",
+   "targets": {
+    "hi": "द्रव्यमान"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "friction",
+   "subject": "physics",
+   "definition": "The force that opposes motion between surfaces in contact",
+   "targets": {
+    "hi": "घर्षण"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "pressure",
+   "subject": "physics",
+   "definition": "Force acting on a unit area",
+   "targets": {
+    "hi": "दाब"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "electric current",
+   "subject": "physics",
+   "definition": "The flow of electric charge",
+   "targets": {
+    "hi": "विद्युत धारा"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "resistance",
+   "subject": "physics",
+   "definition": "Opposition to the flow of electric current",
+   "targets": {
+    "hi": "प्रतिरोध"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "reflection",
+   "subject": "physics",
+   "definition": "Bouncing back of light from a surface",
+   "targets": {
+    "hi": "परावर्तन"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "refraction",
+   "subject": "physics",
+   "definition": "Bending of light as it passes from one medium to another",
+   "targets": {
+    "hi": "अपवर्तन"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "atom",
+   "subject": "chemistry",
+   "definition": "The smallest particle of an element",
+   "targets": {
+    "hi": "परमाणु"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "molecule",
+   "subject": "chemistry",
+   "definition": "Two or more atoms joined together",
+   "targets": {
+    "hi": "अणु"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "element",
+   "subject": "chemistry",
+   "definition": "A substance made of only one kind of atom",
+   "targets": {
+    "hi": "तत्व"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "compound",
+   "subject": "chemistry",
+   "definition": "A substance made of two or more elements chemically combined",
+   "targets": {
+    "hi": "यौगिक"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "acid",
+   "subject": "chemistry",
+   "definition": "A substance that turns blue litmus red",
+   "targets": {
+    "hi": "अम्ल"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "evaporation",
+   "subject": "chemistry",
+   "definition": "Change of a liquid into vapour below its boiling point",
+   "targets": {
+    "hi": "वाष्पीकरण"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "density",
+   "subject": "physics",
+   "definition": "Mass per unit volume",
+   "targets": {
+    "hi": "घनत्व"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "motion",
+   "subject": "physics",
+   "definition": "A change in the position of an object with time",
+   "targets": {
+    "hi": "गति",
+    "kn": "ಚಲನೆ",
+    "te": "చలనం"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "gravity",
+   "subject": "physics",
+   "definition": "The force that pulls objects towards the Earth",
+   "targets": {
+    "hi": "गुरुत्व",
+    "kn": "ಗುರುತ್ವ",
+    "te": "గురుత్వం"
+   },
+   "grade_from": 6,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  },
+  {
+   "term": "respiration",
+   "subject": "biology",
+   "definition": "How living things release energy from food, usually using oxygen",
+   "targets": {
+    "hi": "श्वसन",
+    "kn": "ಉಸಿರಾಟ",
+    "te": "శ్వాసక్రియ"
+   },
+   "grade_from": 7,
+   "review_status": "unreviewed",
+   "ambiguous": false
+  }
+ ]
+}
