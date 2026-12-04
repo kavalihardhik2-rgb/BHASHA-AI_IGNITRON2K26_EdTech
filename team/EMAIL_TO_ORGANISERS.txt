@@ -1,0 +1,18 @@
+Subject: CodeRush 2026, Team Vidya Vertex: question about our prototype and AI tools
+
+Dear CodeRush organising committee,
+
+We are Team Vidya Vertex (EdTech domain): Hardhik Kavali (team lead), Hrishikesh S P, Gooty Vamshi Reddy and B Mohan Krishna.
+
+For the shortlisting round we built a working prototype of our project, BHASHA AI, a multilingual learning platform. Before the hackathon we would like to check two points against rules 2.2 and 2.5:
+
+1. May we bring this prototype to the event and extend it during the 24 hours? We will declare it clearly in our first commit and to the judges, and all new work will be committed during the event. If that isn't allowed, we will build the project from scratch at the venue.
+
+2. Are AI coding assistants allowed during the hackathon?
+
+We want to make sure we follow the rules exactly. Thank you for your help.
+
+Regards,
+Hardhik Kavali
+Team lead, Vidya Vertex
+[phone number]
